@@ -6,6 +6,9 @@
         },
         "B": {
             "base": "https://raw.githubusercontent.com/fabg05/biollave-esp32-firmware/main/B/"
+        },
+        "C": {
+            "base": "https://raw.githubusercontent.com/fabg05/biollave-esp32-firmware/main/C/"
         }
     }
 }
